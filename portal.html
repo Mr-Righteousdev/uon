@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student Portal - University of Nairobi">
+  <title>Student Portal | University of Nairobi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .portal-hero { background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%); }
+    .login-container { max-width: 440px; margin: 0 auto; }
+    .login-card { background: var(--color-surface); border-radius: var(--radius-lg); padding: var(--space-xl); box-shadow: var(--shadow-lg); }
+    .login-header { text-align: center; margin-bottom: var(--space-xl); }
+    .login-header h2 { font-size: 1.5rem; margin-bottom: var(--space-sm); }
+    .login-header p { color: var(--color-text-secondary); font-size: 0.9375rem; }
+    .form-group { margin-bottom: var(--space-lg); }
+    .form-group label { display: block; font-weight: 500; margin-bottom: var(--space-sm); font-size: 0.9375rem; }
+    .form-group input { width: 100%; height: 48px; padding: 0 var(--space-md); border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 1rem; transition: border-color 0.2s; }
+    .form-group input:focus { outline: none; border-color: var(--color-primary); }
+    .form-group .help-text { font-size: 0.8125rem; color: var(--color-text-secondary); margin-top: var(--space-xs); }
+    .login-btn { width: 100%; height: 48px; font-size: 1rem; }
+    .quick-links-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-md); margin-top: var(--space-2xl); }
+    .quick-link-item { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: var(--space-lg); text-align: center; transition: all 0.25s; }
+    .quick-link-item:hover { border-color: var(--color-accent); transform: translateY(-2px); }
+    .quick-link-item svg { width: 32px; height: 32px; color: var(--color-primary); margin-bottom: var(--space-sm); }
+    .quick-link-item span { font-size: 0.875rem; font-weight: 500; display: block; }
+    @media (max-width: 768px) { .quick-links-grid { grid-template-columns: repeat(2, 1fr); } }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">UoN</span>
+        <span>University of Nairobi</span>
+      </a>
+      <nav class="nav-main" id="navMain">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="faculties.html" class="nav-link">Faculties</a>
+        <a href="programmes.html" class="nav-link">Programmes</a>
+        <a href="news.html" class="nav-link">News & Events</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <a href="portal.html" class="btn btn-portal" style="background: var(--color-primary); color: #fff;">Student Portal</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main style="margin-top: var(--header-height);">
+    <section class="hero portal-hero" style="min-height: 280px;">
+      <div class="hero-pattern"></div>
+      <div class="container">
+        <div class="hero-content" style="text-align: center;">
+          <h1>Student Portal</h1>
+          <p class="hero-subtitle">Access your academic records, results, and university services</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="login-container">
+          <div class="login-card">
+            <div class="login-header">
+              <h2>Login to Student Portal</h2>
+              <p>Use your registration number and password</p>
+            </div>
+            <form>
+              <div class="form-group">
+                <label for="regNumber">Registration Number</label>
+                <input type="text" id="regNumber" placeholder="e.g., AB123/4567/2022" required>
+                <p class="help-text">Your registration number is in your admission letter</p>
+              </div>
+              <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+              </div>
+              <button type="submit" class="btn btn-primary login-btn">Sign In</button>
+            </form>
+            <p style="text-align: center; margin-top: var(--space-lg); font-size: 0.875rem;">
+              <a href="#">Forgot password?</a> | <a href="#">Need help?</a>
+            </p>
+          </div>
+        </div>
+
+        <h2 style="text-align: center; margin-top: var(--space-3xl); margin-bottom: var(--space-lg);">Quick Links</h2>
+        <div class="quick-links-grid">
+          <a href="#" class="quick-link-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+            <span>Results</span>
+          </a>
+          <a href="#" class="quick-link-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            <span>Timetable</span>
+          </a>
+          <a href="#" class="quick-link-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            <span>Fees</span>
+          </a>
+          <a href="#" class="quick-link-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            <span>Library</span>
+          </a>
+          <a href="#" class="quick-link-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Help Desk</span>
+          </a>
+          <a href="#" class="quick-link-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <span>Profile</span>
+          </a>
+          <a href="#" class="quick-link-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>
+            <span>Documents</span>
+          </a>
+          <a href="#" class="quick-link-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01"/></svg>
+            <span>FAQ</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About UoN</h4>
+          <ul><li><a href="#">History</a></li><li><a href="#">Vision & Mission</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Academics</h4>
+          <ul><li><a href="faculties.html">Faculties</a></li><li><a href="programmes.html">Programmes</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Students</h4>
+          <ul><li><a href="portal.html">Student Portal</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul><li><a href="contact.html">Contact Us</a></li></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-brand">University of Nairobi</span>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMain = document.getElementById('navMain');
+    menuToggle.addEventListener('click', () => {
+      menuToggle.setAttribute('aria-expanded', menuToggle.getAttribute('aria-expanded') === 'true' ? 'false' : 'true');
+      navMain.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
